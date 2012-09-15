@@ -1,3 +1,5 @@
 Welcome to the OpenRAVE wiki!
 
-:ref:`OpenChallenges`
+`Open Challenges <https://github.com/rdiankov/openrave/wiki/OpenChallenges>`_
+
+`Release Notes <https://github.com/rdiankov/openrave/wiki/ReleaseNotes>`_
