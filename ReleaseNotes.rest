@@ -1,7 +1,7 @@
 Debian Packages
 ===============
 
-[http://openrave.org/docs/latest_stable/devel/releases/#release-process OpenRAVE Release]
+`OpenRAVE Release <http://openrave.org/docs/latest_stable/devel/releases/#release-process>`_
 
 Collada DOM
 -----------
