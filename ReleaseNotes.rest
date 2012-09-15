@@ -1,0 +1,27 @@
+Debian Packages
+===============
+
+[http://openrave.org/docs/latest_stable/devel/releases/#release-process OpenRAVE Release]
+
+Collada DOM
+-----------
+
+.. code-block:: bash
+
+  cmake -DOPT_BUILD_PACKAGES=ON -DOPT_DOUBLE_PRECISION=ON -DDPUT_HOST="ppa:openrave/testing" -DPACKAGE_VERSION="0" -DCPACK_PACKAGE_CONTACT="OpenRAVE Testing (Testing and Releasing of OpenRAVE Packages) <openrave.testing@gmail.com>"
+  
+  cmake -DOPT_BUILD_PACKAGES=ON -DOPT_BUILD_PACKAGE_DEFAULT=OFF -DOPT_DOUBLE_PRECISION=OFF -DDPUT_HOST="ppa:openrave/testing" -DPACKAGE_VERSION="0" -DCPACK_PACKAGE_CONTACT="OpenRAVE Testing (Testing and Releasing of OpenRAVE Packages) <openrave.testing@gmail.com>"
+
+Assimp
+------
+
+.. code-block:: bash
+
+  cmake -DOPT_BUILD_PACKAGES=ON -DPACKAGE_VERSION=0 -DBUILD_ASSIMP_SAMPLES:BOOL=OFF -DDPUT_HOST="ppa:openrave/testing" -DCPACK_PACKAGE_CONTACT="OpenRAVE Testing (Testing and Releasing of OpenRAVE Packages) <openrave.testing@gmail.com>" 
+
+FParser
+-------
+
+.. code-block:: bash
+
+  cmake -DOPT_BUILD_PACKAGES=ON -DPACKAGE_VERSION=0  -DDPUT_HOST="ppa:openrave/testing" -DCPACK_PACKAGE_CONTACT="OpenRAVE Testing (Testing and Releasing of OpenRAVE Packages) <openrave.testing@gmail.com>" 
