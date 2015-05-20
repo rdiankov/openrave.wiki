@@ -17,7 +17,7 @@ Assimp
 
 .. code-block:: bash
 
-  cmake -DOPT_BUILD_PACKAGES=ON -DPACKAGE_VERSION=0 -DBUILD_ASSIMP_SAMPLES:BOOL=OFF -DDPUT_HOST="ppa:openrave/testing" -DCPACK_PACKAGE_CONTACT="OpenRAVE Testing (Testing and Releasing of OpenRAVE Packages) <openrave.testing@gmail.com>" 
+   cmake -DASSIMP_OPT_BUILD_PACKAGES=ON -DASSIMP_PACKAGE_VERSION=0 -DASSIMP_BUILD_SAMPLES:BOOL=OFF -DDPUT_HOST="ppa:openrave/testing" -DCPACK_PACKAGE_CONTACT="OpenRAVE Testing (Testing and Releasing of OpenRAVE Packages) <openrave.testing@gmail.com>" -DCPACK_DEBIAN_DISTRIBUTION_NAME=debian -DCPACK_DEBIAN_PACKAGE_SOURCE_COPY= -DCPACK_DEBIAN_DISTRIBUTION_RELEASES=wheezy 
 
 FParser
 -------
